@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: happy-govind-e4fb42b56d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: happy-govind-e4fb42b56d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
